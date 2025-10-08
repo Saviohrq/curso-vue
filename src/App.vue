@@ -12,10 +12,11 @@
   //import Ex09 from './components/Ex09-Submit.vue';
   //import Ex10 from './components/Ex10-Lifecycle.vue';
   //import Ex11 from './components/Ex11-Props1.vue';
-  import Ex12 from './components/Ex12-Rotas.vue';
+  //import Ex12 from './components/Ex12-Rotas.vue';
+  import Ex13 from './components/Ex13-Requisicao.vue';
 </script> 
 
 <!-- HTML -->
 <template>
-  <Ex12></Ex12>
+  <Ex13></Ex13>
 </template>
